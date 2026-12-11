@@ -1,0 +1,1 @@
+# EX6-Information-Retrieval-Using-Vector-Space-Model-in-Python
